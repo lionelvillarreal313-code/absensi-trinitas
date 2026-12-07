@@ -1,0 +1,2 @@
+Database SQLite dibuat otomatis di folder ini saat server pertama kali dijalankan.
+File .db tidak ikut di-commit ke GitHub.
